@@ -1,1 +1,151 @@
-{"v":1,"updated":"2026-11-08","pics":[]}
+{
+ "v": 1,
+ "updated": "2026-12-24",
+ "pics": [
+  {
+   "id": "r_cat",
+   "kind": "art",
+   "name": {
+    "ko": "창가의 고양이",
+    "en": "Cat by the Window",
+    "ja": "窓辺の猫",
+    "de": "Katze am Fenster",
+    "fr": "Chat à la fenêtre",
+    "es": "Gato en la ventana",
+    "pt": "Gato na janela",
+    "id": "Kucing di Jendela",
+    "th": "แมวริมหน้าต่าง",
+    "vi": "Mèo bên cửa sổ",
+    "zh-CN": "窗边的猫",
+    "zh-TW": "窗邊的貓"
+   },
+   "regions": 933,
+   "rev": 1,
+   "shape": "tall",
+   "files": [
+    "data.json",
+    "map.png",
+    "line.webp",
+    "done.webp",
+    "thumb.webp"
+   ],
+   "group": "animal"
+  },
+  {
+   "id": "r_lion",
+   "kind": "art",
+   "name": {
+    "ko": "초원의 사자",
+    "en": "Savanna Lion",
+    "ja": "草原のライオン",
+    "de": "Löwe in der Savanne",
+    "fr": "Lion de la savane",
+    "es": "León de la sabana",
+    "pt": "Leão da savana",
+    "id": "Singa di Sabana",
+    "th": "สิงโตแห่งทุ่งหญ้า",
+    "vi": "Sư tử thảo nguyên",
+    "zh-CN": "草原上的狮子",
+    "zh-TW": "草原上的獅子"
+   },
+   "regions": 795,
+   "rev": 1,
+   "shape": "tall",
+   "files": [
+    "data.json",
+    "map.png",
+    "line.webp",
+    "done.webp",
+    "thumb.webp"
+   ],
+   "group": "animal"
+  },
+  {
+   "id": "r_orca",
+   "kind": "art",
+   "name": {
+    "ko": "바다 위 범고래",
+    "en": "Leaping Orca",
+    "ja": "跳ねるシャチ",
+    "de": "Springender Orca",
+    "fr": "Orque bondissante",
+    "es": "Orca saltando",
+    "pt": "Orca saltando",
+    "id": "Orca Melompat",
+    "th": "วาฬเพชฌฆาตกระโดด",
+    "vi": "Cá voi sát thủ tung mình",
+    "zh-CN": "跃出海面的虎鲸",
+    "zh-TW": "躍出海面的虎鯨"
+   },
+   "regions": 629,
+   "rev": 1,
+   "shape": "tall",
+   "files": [
+    "data.json",
+    "map.png",
+    "line.webp",
+    "done.webp",
+    "thumb.webp"
+   ],
+   "group": "ocean"
+  },
+  {
+   "id": "r_xmasmarket",
+   "kind": "art",
+   "name": {
+    "ko": "크리스마스 시장",
+    "en": "Christmas Market",
+    "ja": "クリスマスマーケット",
+    "de": "Weihnachtsmarkt",
+    "fr": "Marché de Noël",
+    "es": "Mercado navideño",
+    "pt": "Mercado de Natal",
+    "id": "Pasar Natal",
+    "th": "ตลาดคริสต์มาส",
+    "vi": "Chợ Giáng sinh",
+    "zh-CN": "圣诞集市",
+    "zh-TW": "聖誕市集"
+   },
+   "regions": 991,
+   "rev": 1,
+   "shape": "tall",
+   "files": [
+    "data.json",
+    "map.png",
+    "line.webp",
+    "done.webp",
+    "thumb.webp"
+   ],
+   "group": "season"
+  },
+  {
+   "id": "r_cardinal",
+   "kind": "art",
+   "name": {
+    "ko": "눈 속의 홍관조",
+    "en": "Cardinal in the Snow",
+    "ja": "雪の中のカーディナル",
+    "de": "Kardinal im Schnee",
+    "fr": "Cardinal dans la neige",
+    "es": "Cardenal en la nieve",
+    "pt": "Cardeal na neve",
+    "id": "Burung Kardinal di Salju",
+    "th": "นกคาร์ดินัลกลางหิมะ",
+    "vi": "Chim hồng y trong tuyết",
+    "zh-CN": "雪中红雀",
+    "zh-TW": "雪中紅雀"
+   },
+   "regions": 902,
+   "rev": 1,
+   "shape": "tall",
+   "files": [
+    "data.json",
+    "map.png",
+    "line.webp",
+    "done.webp",
+    "thumb.webp"
+   ],
+   "group": "season"
+  }
+ ]
+}
